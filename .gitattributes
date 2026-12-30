@@ -1,0 +1,12 @@
+*.command text eol=lf
+*.py text eol=lf
+*.js text eol=lf
+*.mjs text eol=lf
+*.cjs text eol=lf
+*.onnx binary
+*.wasm binary
+*.bcmap binary
+*.ttf binary
+*.pfb binary
+*.tar binary
+
